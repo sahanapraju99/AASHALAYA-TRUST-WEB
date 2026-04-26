@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest News - Ashalaya Trust</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><img src="images/LG.jpeg" alt="Ashalaya Trust Logo" class="logo-img"> ASHALAYA TRUST</div>
+            <ul class="nav-links">
+                <li><a href="ASHALAYA TRUST WEB.html">Home</a></li>
+                 <li class="dropdown">
+                    <a href="about.html" class="dropbtn">About Us</a>
+                    <div class="dropdown-content">
+                        <a href="about-ashalaya.html">About Ashalaya</a>
+                        <a href="about-phjc.html">About PHJC</a>
+                    </div>
+                </li>
+                <li><a href="what-we-do.html">What We Do</a></li>
+                <li><a href="skill-training.html">Skill Training</a></li>
+                <li class="dropdown">
+                    <a href="projects.html" class="dropbtn">Impacts</a>
+                    <div class="dropdown-content">
+                        <a href="projects.html#project1">KATHERIN HOME</a>
+                        <a href="projects.html#project2">EDUCATION PROGRAM</a>
+                        <a href="projects.html#project3">HEALTH CARE PROGRAM</a>
+                        <a href="projects.html#project4">MIGRANT SUPPORT PROGRAM</a>
+                        <a href="projects.html#project5">SOCIAL-ECONOMIC DEVLOPMENT OF WOMEN</a>
+                        <a href="projects.html#project6">PROGRAM FOR DIFFERENTLY ABLED</a>
+                        <a href="projects.html#project7">ENVIRONMENT SUSTAINABILITY PROGRAM</a>
+                    </div>
+                </li>
+                <li><a href="news.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="page-header">
+        <h1>Gallery</h1>
+        <p>Explore our impact through photos</p>
+    </section>
+
+    <!-- Content -->
+    <section class="content-section">
+        <div class="container">
+            <h2 style="text-align: center;">Project Gallery</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-title="Independence Day Celebration" data-date="15 August 2025" data-info="Community unity and national pride celebration with cultural performances and flag hoisting." data-more='["images/AS.jpeg","images/BCS.jpg","images/HM.jpg"]'>
+                    <img src="images/E.jpg" alt="Independence Day celebration">
+                    <div class="gallery-item-caption">Independence Day Celebration</div>
+                </div>
+                <div class="gallery-item" data-title="International Women’s Day Event" data-date="8 March 2026" data-info="Women achievers recognized with workshops, skill sessions and empowerment awards." data-more='["images/Roshni.jpeg","images/BT.jpg","images/E.jpg"]'>
+                    <img src="images/HM.jpg" alt="Women’s Day event">
+                    <div class="gallery-item-caption">International Women’s Day Event</div>
+                </div>
+                <div class="gallery-item" data-title="Community Cultural Festival" data-date="1 January 2026" data-info="Local artists and students perform traditional dance and music to celebrate heritage." data-more='["images/BCS.jpg","images/Tailoring.jpg","images/SE.jpg"]'>
+                    <img src="images/BCS.jpg" alt="Community festival">
+                    <div class="gallery-item-caption">Community Cultural Festival</div>
+                </div>
+                <div class="gallery-item" data-title="Health Camp Awareness Drive" data-date="20 February 2026" data-info="Free health screening, workshops on hygiene and nutrition for community wellness." data-more='["images/HM.jpg","images/E.jpg","images/AS.jpeg"]'>
+                    <img src="images/HM.jpg" alt="Health camp celebration">
+                    <div class="gallery-item-caption">Health Camp Awareness Drive</div>
+                </div>
+                <div class="gallery-item" data-title="Education Day & Skill Training" data-date="25 November 2025" data-info="Students engage in learning modules and talent demonstrations for educational excellence." data-more='["images/TAILORING.jpg","images/SE.jpg","images/BT.jpg"]'>
+                    <img src="images/TAILORING.jpg" alt="Education day celebration">
+                    <div class="gallery-item-caption">Education Day & Skill Training</div>
+                </div>
+                <div class="gallery-item" data-title="Children’s Day Gratitude Program" data-date="14 November 2025" data-info="Children’s achievements celebrated with games, awards and inspirational talks." data-more='["images/SE.jpg","images/Roshni.jpeg","images/E.jpg"]'>
+                    <img src="images/SE.jpg" alt="Children’s day celebration">
+                    <div class="gallery-item-caption">Children’s Day Gratitude Program</div>
+                </div>
+                <div class="gallery-item" data-title="Festive Skill Fair" data-date="10 October 2025" data-info="A showcase of trainee talents, with stalls, displays, and skill challenges." data-more='["images/BT.jpg","images/HM.jpg","images/TAILORING.jpg"]'>
+                    <img src="images/BT.jpg" alt="Festive skill fair">
+                    <div class="gallery-item-caption">Festive Skill Fair</div>
+                </div>
+                <div class="gallery-item" data-title="Success Stories Celebration" data-date="5 December 2025" data-info="Honoring alumni who completed courses and achieved career placements." data-more='["images/E.jpg","images/AS.jpeg","images/Roshni.jpeg"]'>
+                    <img src="images/E.jpg" alt="Success celebration ceremony">
+                    <div class="gallery-item-caption">Success Stories Celebration</div>
+                </div>
+                <div class="gallery-item" data-title="Volunteer Appreciation Day" data-date="30 September 2025" data-info="Volunteer contributions honored with certificates and a closing program." data-more='["images/AS.jpeg","images/SE.jpg","images/HM.jpg"]'>
+                    <img src="images/HM.jpg" alt="Volunteer appreciation event">
+                    <div class="gallery-item-caption">Volunteer Appreciation Day</div>
+                </div>
+            </div>
+        </div>  
+    </section>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal" style="display:none;">
+        <div class="gallery-modal-content">
+            <span id="gallery-modal-close" class="gallery-modal-close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-date" class="gallery-modal-date"></p>
+            <p id="modal-info" class="gallery-modal-info"></p>
+            <div id="modal-photos" class="gallery-modal-photos"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Ashalaya Trust</h4>
+                <p>A Society Where Justice Prevail</p>
+                <p><strong>Email:</strong> <a href="mailto:info@ashalayaphjc.org">info@ashalayaphjc.org</a></p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/ashalayaphjc" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm5 3.5A4.5 4.5 0 1 1 7.5 10 4.5 4.5 0 0 1 12 5.5zm5.5-.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+                        Instagram
+                    </a>
+                    <a href="https://www.facebook.com/ashalayaphjc" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12.07C22 6.52 17.52 2 12 2S2 6.52 2 12.07c0 5 3.66 9.13 8.44 9.93v-7.03H8.9v-2.9h1.54V9.4c0-1.52.9-2.35 2.28-2.35.66 0 1.35.12 1.35.12v1.48h-.76c-.75 0-.98.47-.98.95v1.14h1.66l-.4 3h-2.1v6.4A10 10 0 0 0 22 12.07z"/></svg>
+                        Facebook
+                    </a>
+                    <a href="https://www.linkedin.com/company/ashalayaphjc" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 .01 0zm.02 4.5h-4v11h4v-11zm5.5 0h-3.98v11h3.98v-5.5c0-2.16 2.58-2.32 2.58 0v5.5h3.98v-6.2c0-3.96-4.26-3.82-4.26 0v.7z"/></svg>
+                        LinkedIn
+                    </a>
+                    <a href="https://twitter.com/ashalayaphjc" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.46 6c-.77.34-1.6.57-2.46.67a4.31 4.31 0 0 0 1.88-2.37 8.59 8.59 0 0 1-2.73 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.15 4.8a4.28 4.28 0 0 0 1.33 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.6 8.6 0 0 1 2 19.54 12.1 12.1 0 0 0 8.29 21c7.55 0 11.68-6.26 11.68-11.68 0-.18-.01-.36-.02-.53A8.36 8.36 0 0 0 22.46 6z"/></svg>
+                        Twitter
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="skill-training.html">Skill Training</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Email: <a href="mailto:info@ashalayaphjc.org">info@ashalayaphjc.org</a></p>
+                <p>Phone:</p>
+                <p>+91-9480015940</p>
+                <p>+91-7259194238</p>
+                <p>080-29791022</p>
+            </div>
+            <div class="footer-section">
+                <h4>Location</h4>
+                <h5>Ashalaya Trust, Vidyanagar Central Telecom Society, Bengaluru, Karnataka-562157</h5>
+                <iframe src="https://maps.google.com/maps?q=Ashalaya+Trust+Vidyanagar+Central+Telecom+Society+Bengaluru+Karnataka&t=&z=15&ie=UTF8&iwloc=&output=embed" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map-iframe"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; ashalaya trust. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const modal = document.getElementById('gallery-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDate = document.getElementById('modal-date');
+        const modalInfo = document.getElementById('modal-info');
+        const modalPhotos = document.getElementById('modal-photos');
+        const modalClose = document.getElementById('gallery-modal-close');
+
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const title = item.getAttribute('data-title');
+                const date = item.getAttribute('data-date');
+                const info = item.getAttribute('data-info');
+                const more = JSON.parse(item.getAttribute('data-more') || '[]');
+
+                modalTitle.textContent = title || 'Event Detail';
+                modalDate.textContent = date ? `Date: ${date}` : '';
+                modalInfo.textContent = info || '';
+                modalPhotos.innerHTML = '';
+
+                if (more.length === 0) {
+                    const img = document.createElement('img');
+                    const baseImg = item.querySelector('img');
+                    img.src = baseImg.src;
+                    img.alt = baseImg.alt;
+                    modalPhotos.appendChild(img);
+                } else {
+                    more.forEach(src => {
+                        const img = document.createElement('img');
+                        img.src = src;
+                        img.alt = title;
+                        modalPhotos.appendChild(img);
+                    });
+                }
+
+                modal.style.display = 'flex';
+            });
+        });
+
+        modalClose.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        modal.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+    <script>
+        // Show dropdown on hover while keeping top-level page links functional.
+        document.querySelectorAll('.dropdown').forEach(drop => {
+            drop.addEventListener('mouseenter', () => {
+                drop.classList.add('show');
+            });
+            drop.addEventListener('mouseleave', () => {
+                drop.classList.remove('show');
+            });
+        });
+
+        // Highlight active navigation link
+        function setActiveNav() {
+            const currentPage = window.location.pathname.split('/').pop() || 'ASHALAYA TRUST WEB.html';
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            navLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href.includes(currentPage) || (currentPage === '' && href.includes('ASHALAYA TRUST WEB.html'))) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        }
+        
+        setActiveNav();
+
+        // Close dropdown when clicking outside.
+        document.addEventListener('click', event => {
+            if (!event.target.closest('.dropdown')) {
+                document.querySelectorAll('.dropdown.show').forEach(dd => {
+                    dd.classList.remove('show');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
